@@ -2,7 +2,7 @@
   "name": "my-portfolio",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://skruty.github.io/dawidklimek.github.io",
+  "homepage": "https://skruty.github.io/",
   "type": "module",
   "scripts": {
     "dev": "vite",
